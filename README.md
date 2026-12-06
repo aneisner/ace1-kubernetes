@@ -46,6 +46,8 @@ Die Dateien wurden mehrfach geprüft: Zeile für Zeile gegen das Buch gelesen un
 
 Trotzdem können Dateien Fehler enthalten, und Versionen ändern sich. Lies jede Datei, bevor du sie anwendest, und prüfe sie gegen die offizielle Dokumentation.
 
+Fehler im Buch und Änderungen seit dem Druck stehen in [ERRATA.md](ERRATA.md). Dort steht auch, wie du einen Fehler meldest.
+
 ## Haftung
 
 Du nutzt alles auf eigene Gefahr. Ich übernehme keine Haftung für Schäden, die durch die Verwendung dieser Dateien entstehen, einschließlich Datenverlust, soweit das gesetzlich zulässig ist. Sichere deine Daten, bevor du etwas ausprobierst.
