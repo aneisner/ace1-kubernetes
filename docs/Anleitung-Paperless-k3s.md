@@ -692,7 +692,7 @@ kubectl delete namespace headlamp
 ## 16. Git
 
 ```bash
-cd $HOME/development/ace1-kubernetes
+cd $HOME/development/buecher/ace1-kubernetes
 git init
 printf 'homelab-ca.crt\n*.key\n*secret*.yaml\n' > .gitignore
 git add paperless/ headlamp/ metallb-config.yaml traefik-values.yaml ca.yaml .gitignore README.md REQUIREMENTS.md

@@ -1,11 +1,11 @@
 #!/bin/bash
 # Verteilt die heruntergeladenen Dateien aus docs/ an die richtigen Stellen.
-# Aufruf:  bash $HOME/development/ace1-kubernetes/docs/dateien-verteilen.sh
+# Aufruf:  bash $HOME/development/buecher/ace1-kubernetes/docs/dateien-verteilen.sh
 # Das Skript committet nichts. Es bricht ab, wenn README/REQUIREMENTS im Repo
 # noch ungespeicherte Änderungen haben.
 set -eu
 
-REPO="$HOME/development/ace1-kubernetes"
+REPO="$HOME/development/buecher/ace1-kubernetes"
 DOCS="$REPO/docs"
 NOTIZEN="$HOME/k8s-notizen"
 
