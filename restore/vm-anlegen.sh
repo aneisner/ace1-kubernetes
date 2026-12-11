@@ -1,4 +1,12 @@
 #!/usr/bin/env bash
+# SPDX-FileCopyrightText: 2026 Antonio Eisner
+# SPDX-License-Identifier: MIT
+#
+# Code zum Buch "Verbrannt und wieder auferstanden: wie der Phönix aus der Asche":
+# https://github.com/aneisner/ace1-kubernetes
+# Nutzung auf eigene Gefahr, ohne Gewähr. Details: Datei LICENSE.
+# Fragen und Fehler bitte als Issue im Repository melden.
+#
 # vm-anlegen.sh: legt auf einem Debian-Rechner mit libvirt/KVM eine VM an.
 # Das Skript läuft auf dem Mac (oder einem anderen Linux-Rechner) und steuert den Host per SSH.
 #

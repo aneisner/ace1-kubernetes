@@ -1,4 +1,12 @@
 #!/usr/bin/env bash
+# SPDX-FileCopyrightText: 2026 Antonio Eisner
+# SPDX-License-Identifier: MIT
+#
+# Code zum Buch "Verbrannt und wieder auferstanden: wie der Phönix aus der Asche":
+# https://github.com/aneisner/ace1-kubernetes
+# Nutzung auf eigene Gefahr, ohne Gewähr. Details: Datei LICENSE.
+# Fragen und Fehler bitte als Issue im Repository melden.
+#
 # restore-paperless.sh: baut k3s mit Paperless-ngx auf einem frischen
 # Debian-13-Rechner wieder auf.
 #
